@@ -1,0 +1,57 @@
+body{
+    font-family: Arial;
+    margin:0;
+}
+
+ /*inicio o menu depagina*/
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    background:#eee;
+    padding:10px 20px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:15px;
+}
+
+/* imagen */
+
+.principal{
+    height:60vh;
+    background-image:url("https://images.unsplash.com/photo-1599058917212-d750089bc07e");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    text-align:center;
+    color:white;
+    padding-top:100px;
+}
+
+
+.principal button{
+    padding:10px;
+    margin-top:10px;
+}
+
+/* Planes con costo */
+
+.planes{
+    text-align:center;
+    padding:30px;
+}
+
+.plan{
+    border:1px solid rgb(202, 31, 31);
+    margin:10px;
+    padding:15px;
+}
+
+.premium{
+    background:rgb(206, 103, 44);
+    color:rgb(73, 61, 61);
+}
